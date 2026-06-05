@@ -2,9 +2,10 @@
 
 **Adaptive Conformal Prediction for Uncertainty-Aware Intrusion Detection in Internet of Medical Things Networks**
 
-> Saif Hameed Abbood, Huda Lafta Majeed, Ali Fahem Neamah, Haza Nuzly Abdull Hamed  
+> Zainab Mohanad Ansaf    Rasha Hani Salman 	Mustafa Azeez al-Mayyahi         Saif H. Alwaeli*	Mohd Shafry Mohd Rahim	Selvakumar Manickam 
 > College of Computer Science and Information Technology, Wasit University, Iraq  
 > School of Computing, Universiti Teknologi Malaysia
+> Cybersecurity Research Centre, Universiti Sains Malaysia
 
 ---
 
